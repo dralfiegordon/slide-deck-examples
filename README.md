@@ -1,10 +1,11 @@
 # Slide Deck Examples
 
+![ Slide Deck Examples — Dr Alfie Gordon](assets/promo/cover.jpg)
+
 **Light. Focus. A better story.**
 
 A downloadable HTML presentation that shows what's possible before you make your own. Explore fifteen interactive slide patterns, choose the ones you like, then let your AI assistant shape a deck around your product.
 
-![The example deck](examples/preview.png)
 
 A white, charcoal and blue visual system based on [my website](https://dralfiegordon.com), with Geist typography embedded for offline use. The first three effect examples demonstrate real lighting and focus sequences.
 
@@ -26,6 +27,8 @@ A white, charcoal and blue visual system based on [my website](https://dralfiego
 No account, build step or package installation is needed to view the supplied deck. Everything the deck needs is inside `index.html`. Its brief builder runs locally; it does not connect to an AI service or send your answers anywhere. You can copy or download the prompt, but answers are not saved between sessions.
 
 ## What you get
+
+![The example deck](examples/preview.png)
 
 - **A complete example deck:** a fictional creative-workspace product called Studio, with original HTML interfaces and geometric artwork.
 - **Fifteen reusable patterns:** lamp spotlights with dimmed surroundings, moving light sweeps, zoom with glowing targets and connected callouts, staged reveals, before/after comparison, clickable features, device screens, animated systems, interactive numbers, zoom, depth, transitions and a simulated walkthrough.
