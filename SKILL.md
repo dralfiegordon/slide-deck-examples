@@ -1,9 +1,9 @@
 ---
-name: product-demo-starter
+name: slide-deck-examples
 description: Build an interactive HTML product demo or presentation from a polished twelve-pattern starter. Use when someone wants a browser-based slide deck, product walkthrough, reusable demo template, or help choosing transitions and effects. Includes guided onboarding, original fictional product examples, editable sources and a single offline HTML output.
 ---
 
-# Product Demo Starter
+# Slide Deck Examples
 
 Turn a product story into a polished, interactive HTML presentation. The bundled Forma deck is a fictional showcase of reusable patterns. It is not a source of facts about the user's product.
 

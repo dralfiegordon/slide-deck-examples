@@ -29,4 +29,4 @@ What is your product, who is the presentation for, and what should they understa
 
 ## Example user prompt
 
-“Use product-demo-starter. I'm presenting a planning tool to a small agency team in five minutes. Show how ideas become reviewed work. I like the before/after slider, device screens and product spotlight. Please build a short story using those patterns, and ask me for any missing product facts.”
+“Use slide-deck-examples. I'm presenting a planning tool to a small agency team in five minutes. Show how ideas become reviewed work. I like the before/after slider, device screens and product spotlight. Please build a short story using those patterns, and ask me for any missing product facts.”

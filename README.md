@@ -1,4 +1,4 @@
-# Product Demo Starter
+# Slide Deck Examples
 
 **A product story. Made to move.**
 
@@ -33,11 +33,11 @@ The showcase demonstrates possibilities. Your finished presentation should use t
 
 For Codex, ask its skill installer to install this repository:
 
-> Install the skill from `https://github.com/dralfiegordon/product-demo-starter`.
+> Install the skill from `https://github.com/dralfiegordon/slide-deck-examples`.
 
 Then start with:
 
-> Use $product-demo-starter to help me make my own product demo. Walk me through the options and recommend transitions and effects for my story.
+> Use $slide-deck-examples to help me make my own product demo. Walk me through the options and recommend transitions and effects for my story.
 
 The onboarding happens **when you first use the skill**, not automatically when you download or install it. If your assistant does not support skill installation, give it `SKILL.md`, the `references/` folder and the `src/` files as project context, and ask it to follow the workflow.
 
