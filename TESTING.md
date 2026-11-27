@@ -11,13 +11,18 @@ Checked on 27 November 2026.
 
 ## Browser checks
 
-The generated bundle was served unchanged from a local HTTP server and checked in the Codex in-app browser at 1280 × 720 and 390 × 844.
+The generated bundle was served unchanged from a local HTTP server and checked in the Codex in-app browser at 1280 × 800 and 390 × 844 (updated effects edition).
 
-- Navigated all twelve slides and checked their visible layouts and horizontal overflow. The phone device example now shows one selected device at a time; its selector retains all three views.
+- Navigated all fifteen slides and checked their visible layouts and horizontal overflow. The phone device example now shows one selected device at a time; its selector retains all three views.
 - Checked the comparison slider, all staged reveals, feature-detail opening/closing, device selection, interactive arithmetic, spotlight, card selection and transition selection.
 - Confirmed the illustrative range's maximum produces 80 assets and 160 review touchpoints, and the chart marker follows its curve.
 - Checked autoplay revealing all three sequence steps before moving on; checked the simulated walkthrough reaching its final state and replay control.
 - Checked motion-off, gallery navigation and both manual and animated interaction states.
+- Switched all three lamp targets and verified the dimmed scene, raised card, light cone and changing annotation.
+- Paused and replayed the travelling light; checked that intensity changes update its glow value.
+- Switched all three zoom targets; verified the connector and that the final action button stays inside the frame.
+- Confirmed zero horizontal overflow on all fifteen slides at both widths. Compact card-fan spacing was corrected and checked with all three selections.
+- Geist is bundled as a data URL; the build tests verify its font and licence are present.
 - Filled the onboarding form, selected favourite slides, generated the expected prompt and successfully copied it through the browser's clipboard action.
 - No JavaScript console errors were reported during these checks.
 

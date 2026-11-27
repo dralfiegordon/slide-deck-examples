@@ -23,7 +23,7 @@ What is your product, who is the presentation for, and what should they understa
 - If they have favourites, accept names, numbers or descriptions. Check the pattern map rather than guessing.
 - Ask about duration, brand and materials next, only if not already supplied. Do not block a useful outline on missing logos or screenshots.
 - Explain the deliverable: editable source plus an offline HTML deck. It is a presentation file, not a hosted website or PowerPoint file.
-- Offer a sensible outline before detailed design. Let the user steer without requiring formal approval for every reversible edit.
+- Offer a sensible outline before detailed design. Let the user steer without requiring studiol approval for every reversible edit.
 - Skip the introduction and answered questions when continuing a deck or receiving a complete brief.
 - Never claim installation runs an automatic welcome. The assistant follows these instructions when the skill is invoked.
 

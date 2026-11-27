@@ -38,13 +38,15 @@ class BundleTests(unittest.TestCase):
         text = (ROOT / 'index.html').read_text()
         doc = Document(text)
         self.assertEqual(len(doc.ids), len(set(doc.ids)), 'Duplicate DOM identifiers')
-        self.assertEqual(len(doc.slides), 12)
+        self.assertEqual(len(doc.slides), 15)
         self.assertEqual(sum('hidden' not in s for s in doc.slides), 1)
         for slide in doc.slides:
             for key in ('id', 'data-name', 'data-hint', 'data-transition', 'aria-label'):
                 self.assertTrue(slide.get(key), (slide, key))
         self.assertEqual(doc.external_resources, [])
         self.assertIn("connect-src 'none'", text)
+        self.assertIn('data:font/woff2;base64,', text)
+        self.assertIn('SIL OPEN FONT LICENSE', text)
         self.assertNotIn('@import', (ROOT / 'src/styles.css').read_text())
         self.assertNotIn('url(http', (ROOT / 'src/styles.css').read_text())
 

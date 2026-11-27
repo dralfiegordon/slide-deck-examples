@@ -1,10 +1,16 @@
 # Slide Deck Examples
 
-**A product story. Made to move.**
+**Light. Focus. A better story.**
 
-A downloadable HTML presentation that shows what's possible before you make your own. Explore twelve interactive slide patterns, choose the ones you like, then let your AI assistant shape a deck around your product.
+A downloadable HTML presentation that shows what's possible before you make your own. Explore fifteen interactive slide patterns, choose the ones you like, then let your AI assistant shape a deck around your product.
 
-![The Forma example deck](examples/preview.png)
+![The example deck](examples/preview.png)
+
+A white, charcoal and blue visual system based on [my website](https://dralfiegordon.com), with Geist typography embedded for offline use. The first three effect examples demonstrate real lighting and focus sequences.
+
+![Lamp spotlight, raised card and annotation](examples/lamp-spotlight.png)
+
+![Zoomed interface with a connected callout](examples/zoom-callout.png)
 
 > **Hey, Alfie here.** I built this starter to make the jump from a blank page to a great product demo a little easier. Start with the example, keep the patterns you love, and give them your own story.
 >
@@ -21,13 +27,13 @@ No account, build step or package installation is needed to view the supplied de
 
 ## What you get
 
-- **A complete example deck:** a fictional creative-workspace product called Forma, with original HTML interfaces and geometric artwork.
-- **Twelve reusable patterns:** staged reveals, before/after comparison, clickable features, device screens, animated systems, interactive numbers, zoom, depth, transitions and a simulated walkthrough.
+- **A complete example deck:** a fictional creative-workspace product called Studio, with original HTML interfaces and geometric artwork.
+- **Fifteen reusable patterns:** lamp spotlights with dimmed surroundings, moving light sweeps, zoom with glowing targets and connected callouts, staged reveals, before/after comparison, clickable features, device screens, animated systems, interactive numbers, zoom, depth, transitions and a simulated walkthrough.
 - **A guided starting point:** product, audience, next action, favourite patterns and available materials become one usable prompt.
 - **A reusable AI skill:** a short welcome from the creator, clear questions, a narrative-first workflow and explicit deliverables.
 - **Editable source and a single-file build:** HTML, CSS and plain JavaScript; no framework or external assets.
 
-The showcase demonstrates possibilities. Your finished presentation should use the patterns that support your story, rather than all twelve by default. [Explore the pattern guide →](references/patterns.md)
+The showcase demonstrates possibilities. Your finished presentation should use the patterns that support your story, rather than all fifteen by default. [Explore the pattern guide →](references/patterns.md)
 
 ## Use it as a skill
 
@@ -75,7 +81,7 @@ Change the files in `src/`, then run:
 python3 scripts/build.py
 ```
 
-This replaces `index.html` with the rebuilt deck. Python 3.9+ is sufficient. No dependencies are required. The builder combines source text; newly added screenshots must be embedded explicitly for a self-contained result. See [customising](references/customising.md) before removing or reordering slides, because some example controls refer to specific slide positions.
+This replaces `index.html` with the rebuilt deck. Python 3.9+ is sufficient. No dependencies are required. The builder embeds the supplied Geist font and combines source text; newly added screenshots must be embedded explicitly for a self-contained result. See [customising](references/customising.md) before removing or reordering slides, because the interactive examples have their own control bindings.
 
 For local development, you can serve the folder with:
 
@@ -87,7 +93,7 @@ Then open `http://127.0.0.1:8000` in your browser. Run the checks with `python3 
 
 ## Scope and privacy
 
-Forma, its interface and its example figures are fictional. Replace them with permitted assets and approved facts. Do not carry example metrics into real product claims.
+Studio, its interface and its example figures are fictional. Replace them with permitted assets and approved facts. Do not carry example metrics into real product claims.
 
 No credentials, telemetry, remote fonts or analytics are required. The only external destination in the deck is the optional LinkedIn link. The template does not publish your deck or connect accounts. Keep confidential materials outside this public repository and review files before sharing.
 
@@ -95,4 +101,4 @@ This is an HTML presentation starter. Fullscreen and clipboard behaviour vary by
 
 ## Licence
 
-[MIT](LICENSE). Use, adapt and redistribute the starter, including commercially, while retaining the licence notice. Any assets you add retain their own rights and permissions.
+[MIT](LICENSE) for the starter code and original illustrations. The bundled Geist font uses the [SIL Open Font License](assets/fonts/OFL.txt), also embedded in the HTML. See [third-party notices](THIRD_PARTY.md). Any assets you add retain their own rights and permissions.
