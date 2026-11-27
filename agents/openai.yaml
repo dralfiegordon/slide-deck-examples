@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Demo Starter"
+  short_description: "Turn a product story into an interactive HTML deck"
+  default_prompt: "Use $product-demo-starter to walk me through making my own HTML product presentation."
